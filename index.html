@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Ciclo Sonoro — Encuentro de música electrónica, talleres de producción y sesiones en directo.">
+  <title>Ciclo Sonoro | Encuentro de Producción y Directos</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#inicio" class="logo">Ciclo Sonoro</a>
+      <nav aria-label="Navegación principal">
+        <ul class="nav-list">
+          <li><a href="#programa">Programa</a></li>
+          <li><a href="#inscripcion">Inscripción</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="inicio">
+    <section class="hero">
+      <div class="container">
+        <p class="hero-tag">15 y 16 de mayo · Entrada gratuita con reserva</p>
+        <h1>Dos días de síntesis, directo y cultura sonora independiente</h1>
+        <p class="hero-lead">
+          Talleres prácticos de producción, mesas abiertas sobre sonido y sesiones en vivo en un espacio reducido.
+        </p>
+        <a href="#inscripcion" class="btn btn-primary">Reservar plaza</a>
+      </div>
+    </section>
+
+    <section id="programa" class="section">
+      <div class="container">
+        <h2>Qué encontrarás en esta edición</h2>
+        <div class="cards-grid">
+          <article class="card">
+            <h3>Talleres de directo</h3>
+            <p>Flujos de trabajo con controladoras, cajas de ritmos y configuración de sonido en sala.</p>
+          </article>
+
+          <article class="card">
+            <h3>Acústica y sistemas</h3>
+            <p>Charla técnica sobre ajuste de graves, respuesta en frecuencia y montaje de equipos.</p>
+          </article>
+
+          <article class="card">
+            <h3>Sesiones de cierre</h3>
+            <p>Selección de sets en directo de productores locales invitados durante la tarde y noche.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="inscripcion" class="section section-alt">
+      <div class="container">
+        <h2>Reserva tu plaza o escríbenos</h2>
+        <p>Completa el formulario y te confirmaremos disponibilidad por correo.</p>
+
+        <form id="contact-form" class="contact-form" novalidate>
+          <div class="form-group">
+            <label for="nombre">Nombre completo</label>
+            <input type="text" id="nombre" name="nombre" required autocomplete="name">
+            <span class="error-msg" id="error-nombre" aria-live="polite"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="email">Correo electrónico</label>
+            <input type="email" id="email" name="email" required autocomplete="email">
+            <span class="error-msg" id="error-email" aria-live="polite"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="actividad">Actividad de interés</label>
+            <select id="actividad" name="actividad" required>
+              <option value="">Selecciona una opción</option>
+              <option value="talleres">Talleres de directo</option>
+              <option value="acustica">Charla de acústica y sistemas</option>
+              <option value="completo">Pase completo (ambos días)</option>
+            </select>
+            <span class="error-msg" id="error-actividad" aria-live="polite"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="mensaje">Mensaje o consulta</label>
+            <textarea id="mensaje" name="mensaje" rows="4" required></textarea>
+            <span class="error-msg" id="error-mensaje" aria-live="polite"></span>
+          </div>
+
+          <button type="submit" class="btn btn-primary">Enviar solicitud</button>
+          <p class="form-feedback" id="form-feedback" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contacto" class="site-footer">
+    <div class="container">
+      <p>Ciclo Sonoro · Proyecto de demostración de desarrollo web</p>
+      <p><a href="mailto:info@ciclosonoro.ejemplo">info@ciclosonoro.ejemplo</a></p>
+    </div>
+  </footer>
+
+  <script src="js/form.js"></script>
+</body>
+</html>
